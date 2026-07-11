@@ -1,0 +1,27 @@
+# ========================
+# HotelClient (React/Vite)
+# ========================
+HotelClient/node_modules/
+HotelClient/dist/
+HotelClient/.env
+HotelClient/.env.local
+HotelClient/.env.*.local
+HotelClient/coverage/
+
+# ========================
+# HotelServer (.NET)
+# ========================
+HotelServer/bin/
+HotelServer/obj/
+HotelServer/*.user
+HotelServer/.vs/
+HotelServer/appsettings.Development.json
+
+# ========================
+# General
+# ========================
+.DS_Store
+Thumbs.db
+*.log
+*.suo
+*.userprefs
